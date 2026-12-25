@@ -177,3 +177,5 @@
   .bl-grid-index .bl-card img{ grid-row:1/3; margin:0 } .bl-grid-index .bl-card b{ font-size:20px; font-weight:500; align-self:end; margin:0 } .bl-grid-index .bl-card p{ font-size:14px; align-self:start } }
 .bl-jump small{ white-space:nowrap } .bl-jump{ grid-template-columns:repeat(auto-fit,minmax(190px,1fr)) } .bl-sec-bar{ background:var(--accent)!important } .bl-sec-n{ font-weight:400!important; font-size:26px!important }
 .bl-share a,.bl-share button{ border-radius:0!important } .bl-author{ border-radius:0!important; background:none!important; border-top:1px solid var(--line-soft); padding:26px 0!important }
+.bl-cta h2,.bl-cta h3,.bl-cta .bl-cta-t{ color:#1c1c1a }
+.bl-cta .btn-ghost{ color:#1c1c1a; border-color:#1c1c1a }

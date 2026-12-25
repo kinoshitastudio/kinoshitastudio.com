@@ -799,3 +799,7 @@ main form button,main form input,main form textarea,main form select{ border-rad
 .menu-in>a{ font-family:'Hiragino Sans','Hiragino Kaku Gothic ProN',var(--jp); font-weight:800; font-size:clamp(33px,9vw,58px); line-height:1; letter-spacing:-.03em; padding:0; height:clamp(43px,11.6vw,70px); align-items:center; white-space:nowrap }
 body.menu-open .menu-in>a{ transform:scaleY(.72); transform-origin:left center }
 .menu .n{ transform:scaleY(1.39) }
+.yomu{ list-style:none; margin:34px 0 0; padding:0 }
+.yomu li{ border-top:1px solid var(--line,#cbc6bb) } .yomu a{ display:block; padding:16px 0; color:var(--ink); font-weight:500; text-decoration:none }
+.yomu a:hover{ color:#6E7B14 }
+.tbd{ color:inherit!important }
