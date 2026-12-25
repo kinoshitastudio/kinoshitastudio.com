@@ -785,6 +785,9 @@ main h1 span,main h1 em,main h2 span,main h2 em{ font-style:normal }
 .wk-grid .wk-h{ column-span:all; margin:34px 0 18px; font-size:26px; line-height:1.5 } .wk-grid .wk-h small{ font-size:14px; color:var(--ink-sub); margin-left:14px } .wk-h.is-hide{ display:none }
 .sticky-cta{ background:rgba(235,232,226,.94)!important }
 .shadow,.it-c img,.it-d img,.svc-hero img{ box-shadow:none!important; filter:none!important }
+/* 作品の画像＝少し小さくして真ん中（2026-12-25 木下）。縦長は高さ780まで・横長は幅680まで */
+.wk-page figure{ max-width:none!important; text-align:center } .wk-page figure img{ width:auto!important; max-width:min(100%,680px); max-height:780px; margin:0 auto }
+@media (max-width:760px){ .wk-page figure img{ max-width:100%; max-height:none } }
 .svc-hero h1,.wk-page h1{ font-size:clamp(30px,4vw,54px)!important }
 .frame p b,.frame p strong{ display:inline!important; font-size:inherit!important; color:inherit!important }
 main img,main .works img,main .works figure{ border-radius:0!important }
