@@ -831,3 +831,12 @@ main{ font-size:15px } .wk-page .lead{ font-size:15px!important }
 .tile.solid span.lb br,.tile.ink span.lb br{ display:none } .tile.solid:hover span.lb,.tile.ink:hover span.lb{ color:var(--accent) }
 @media (max-width:560px){ .tiles{ grid-template-columns:1fr 1fr; gap:0 16px } .tile.solid span.lb,.tile.ink span.lb{ font-size:15px } }
 .wk-filter button,form.ct button,form.ct label{ font-weight:500!important } .wk-filter button{ border-width:1px!important; border-color:#8f8b82!important; letter-spacing:.04em } .wk-badge{ font-weight:500!important }
+/* 各ページの一番上の右側＝実物を傾けず、影なしで置く（中身は 頭の絵.py） */
+.svc-hero .grid{ grid-template-columns:1fr 1fr; gap:64px } .hv{ width:100%; max-width:540px; margin-left:auto }
+.hv a,.hv img{ display:block } .hv img{ width:100%; height:auto } .hv a{ transition:opacity .25s } .hv a:hover{ opacity:.78 }
+.hv-s{ display:grid; gap:10px; margin-top:10px } .hv-s.n2{ grid-template-columns:1fr 1fr } .hv-s.n3{ grid-template-columns:1fr 1fr 1fr } .hv.two{ max-width:500px } .hv.two .hv-s{ gap:20px; margin:0 }
+.svc-hero .hv p{ font-size:12px; letter-spacing:.06em; margin:12px 0 0; color:var(--ink-sub) } .hv svg{ display:block; width:100%; height:auto } .hv.web .hv-s img{ aspect-ratio:2/1; object-fit:cover; object-position:top }
+.hv-m{ margin:0; border-top:1px solid #aaa69c } .hv-m>div{ display:grid; grid-template-columns:8em 1fr; padding:20px 0; border-bottom:1px solid #cbc6bb } .hv-m dt{ font-size:13px; color:var(--ink-sub) } .hv-m dd{ margin:0; font-size:16px; font-weight:500 } .hv-m .on dt,.hv-m .on dd{ color:var(--accent) }
+.hv.me{ max-width:300px; margin-right:60px }
+@media (max-width:860px){ .svc-hero .grid{ grid-template-columns:1fr; gap:36px } .hv,.hv.two,.hv.me{ margin:0; max-width:540px } .hv.me img{ width:190px } .hv-m>div{ padding:15px 0; grid-template-columns:7em 1fr } .hv-m dd{ font-size:15px } }
+.hv.low{ max-width:470px } .frame{ border-top-color:#aaa69c!important }
