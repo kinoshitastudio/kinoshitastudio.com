@@ -795,3 +795,7 @@ main form button,main form input,main form textarea,main form select{ border-rad
 .ct-quick a{ border-radius:0!important } .ct-quick .q-line{ background:var(--accent)!important } .ct-quick .q-tel{ background:var(--ink)!important } .ct-send button:hover{ background:#59640f!important }
 @media (max-width:1240px){ .ct-head,.wk-head{ padding-left:24px!important; padding-right:24px!important } }
 @media (max-width:640px){ .ct-head,.wk-head{ padding-left:16px!important; padding-right:16px!important } }
+.menu{ background:var(--ink) } .menu-in{ padding-top:84px }
+.menu-in>a{ font-family:'Hiragino Sans','Hiragino Kaku Gothic ProN',var(--jp); font-weight:800; font-size:clamp(33px,9vw,58px); line-height:1; letter-spacing:-.03em; padding:0; height:clamp(43px,11.6vw,70px); align-items:center; white-space:nowrap }
+body.menu-open .menu-in>a{ transform:scaleY(.72); transform-origin:left center }
+.menu .n{ transform:scaleY(1.39) }
