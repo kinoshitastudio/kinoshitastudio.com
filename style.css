@@ -840,3 +840,5 @@ main{ font-size:15px } .wk-page .lead{ font-size:15px!important }
 .hv.me{ max-width:300px; margin-right:60px }
 @media (max-width:860px){ .svc-hero .grid{ grid-template-columns:1fr; gap:36px } .hv,.hv.two,.hv.me{ margin:0; max-width:540px } .hv.me img{ width:190px } .hv-m>div{ padding:15px 0; grid-template-columns:7em 1fr } .hv-m dd{ font-size:15px } }
 .hv.low{ max-width:470px } .frame{ border-top-color:#aaa69c!important }
+/* 2026-12-26 木下「左寄せになってて壊れてる」＝作品一覧の下の入口：HTML の style が左右の余白を0にしていた */
+.wrap[style*="padding:0 0"]{ padding-left:24px!important; padding-right:24px!important } @media (max-width:640px){ .wrap[style*="padding:0 0"]{ padding-left:16px!important; padding-right:16px!important } }
